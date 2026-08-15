@@ -142,7 +142,6 @@ Para executar o projeto é necessário possuir:
 
 * Node.js;
 * npm;
-* Expo;
 * dispositivo móvel com Expo Go ou emulador Android/iOS.
 
 ## Instalação
